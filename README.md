@@ -1,4 +1,4 @@
-# IVA-SaaS — Çok Kiracılı Otel Yönetim Platformu (PMS)
+# IVA-PMS — Çok Kiracılı Otel Yönetim Platformu (PMS)
 
 [![CI](https://github.com/vscr/IVA-SaaS/actions/workflows/ci.yml/badge.svg)](https://github.com/vscr/IVA-SaaS/actions/workflows/ci.yml)
 ![.NET 10](https://img.shields.io/badge/.NET-10-512BD4)
